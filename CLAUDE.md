@@ -92,5 +92,3 @@ source .envrc && git push https://${GH_TOKEN}@github.com/JulenCestero/webgacy-of
 **Imágenes de producto** — 600x600px, JPG, ~80KB: `npx sharp input.png -o output.jpg -- resize 600 600`.
 
 **Integraciones hardcodeadas** — Mailchimp en `NewsletterSignup.astro` (`gmail.us2.list-manage.com`, u=`e65f0969bdae89ce6a523cdc2`, id=`dcd925529c`); Spotify en `SpotifyEmbed.astro` (album `2f2fEmQkP6dBwOTNs47so9`).
-
-**Commits** — `Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>`
